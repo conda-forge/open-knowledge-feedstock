@@ -1,5 +1,5 @@
 context:
-  version: "0.89.22"
+  version: "0.89.23"
 
 package:
   name: open-knowledge
@@ -7,10 +7,10 @@ package:
 
 source:
   - url: https://registry.npmjs.org/@inkeep/open-knowledge/-/open-knowledge-${{ version }}.tgz
-    sha256: e3e36067e977265840d9ba6105cab77de5165ead1d220b5bc6f708569becf28d
+    sha256: ec95b720b0f15343d744fc2a78e3ec816bb148ed6ad8ec933deca66f6e79e0c5
   # The npm tarball ships prebuilt native bindings only, build them from here.
   - url: https://github.com/inkeep/open-knowledge/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: a87e56d6f6df86e1e9c2e77daa81752b1689eea71061748b2d4d5d44da16c641
+    sha256: 2424746a51b27e3ca6732f324d6b8e0069df40ae558a5f80cb85bde6fc96ff6e
     target_directory: repo
     patches:
       # Use conda-forge's Rust compiler instead of requiring upstream's exact patch release.
